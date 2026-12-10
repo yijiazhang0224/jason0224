@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: Please cite this archived experimental dataset when using the records or analysis code.
+title: TVES research data and analysis archive
+authors:
+  - family-names: Zhang
+    given-names: Yijia
+version: 1.0.0
+date-released: 2026-12-09
+url: https://github.com/yijiazhang0224/jason0224
+type: dataset

@@ -1,0 +1,10 @@
+{
+  "files": 125,
+  "bytes": 19535838,
+  "sha256": "f873cefbf670459ab627e8775f75e6ea18c2caccbb54399656cd17185d5f9778",
+  "scienceqa_rows": 2017,
+  "tves_correct": 1593,
+  "matched_divprune_correct": 1599,
+  "all_counts_match": true,
+  "secret_and_personal_path_scan": "passed"
+}
